@@ -1,6 +1,6 @@
 # Hi, I'm Yılmaz 👋
 
-Designer and digital marketer with 6–7 years in brand identity, advertising and digital marketing. I build AI-powered workflows for creative and marketing work, and I share the tools I make as Claude skills.
+Art director and content creator based in Istanbul. I work on brand identity, visual systems and AI-powered creative workflows, and I build the tools I use as Claude apps and skills.
 
 ## 🛠 Projects
 

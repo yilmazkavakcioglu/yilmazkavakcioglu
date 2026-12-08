@@ -16,5 +16,6 @@ I'm Yılmaz Kavakçıoğlu (Yilmaz Kavakcioglu), an art director and content cre
 ## 📫 Links
 
 - Website: [yilmazkavakcioglu.com](https://yilmazkavakcioglu.com)
+- Profile page: [yilmazkavakcioglu.github.io](https://yilmazkavakcioglu.github.io)
 - LinkedIn: [linkedin.com/in/yilmazkavakcioglu](https://www.linkedin.com/in/yilmazkavakcioglu/)
 - Instagram: [@yilmazcreativee](https://www.instagram.com/yilmazcreativee/)

@@ -1,6 +1,6 @@
-# Hi, I'm Yılmaz 👋
+# Hi, I'm Yılmaz Kavakçıoğlu 👋
 
-Art director and content creator based in Istanbul. I work on brand identity, visual systems and AI-powered creative workflows, and I build the tools I use as Claude apps and skills.
+I'm Yılmaz Kavakçıoğlu (Yilmaz Kavakcioglu), an art director and content creator based in Istanbul. I work on brand identity, visual systems and AI-powered creative workflows, and I build the tools I use as Claude apps and skills.
 
 ## 🛠 Projects
 
